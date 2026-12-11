@@ -6,7 +6,8 @@ The full plan is in docs/PLAN.md. Work one phase at a time and stop at each phas
 ## Commands
 - `npm run tauri dev`: run the app
 - `npm run lint` and `npm test`: UI checks
-- `cargo clippy --all-targets -- -D warnings` and `cargo test` (in src-tauri/): Rust checks
+- `cargo fmt --check`, `cargo clippy --all-targets -- -D warnings` and `cargo test` (in src-tauri/): Rust checks
+- `npm run format` and `cargo fmt`: fix formatting
 
 ## Rules
 - All audio work happens in Rust (src-tauri/src/audio); the UI never touches audio.

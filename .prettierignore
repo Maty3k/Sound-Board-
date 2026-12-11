@@ -1,0 +1,7 @@
+# Markdown is written by hand: keep tables and wrapping as typed.
+*.md
+
+package-lock.json
+src-tauri/target/
+src-tauri/gen/
+src-tauri/icons/
