@@ -1,0 +1,38 @@
+[package]
+name = "soundboard"
+version = "0.1.0"
+description = "Windows soundboard that plays sounds into Discord, games and OBS"
+license = "MIT"
+repository = "https://github.com/Maty3k/Sound-Board-"
+edition = "2024"
+publish = false
+
+[lib]
+# The `_lib` suffix keeps the lib name apart from the bin name, which clashes on Windows
+# (https://github.com/rust-lang/cargo/issues/8519). Desktop only, so an rlib is all we need;
+# mobile targets would also need "staticlib" and "cdylib".
+name = "soundboard_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+dbg_macro = "warn"
+todo = "warn"
+print_stdout = "warn"
+print_stderr = "warn"
+
+# Read the optimization guideline for more details: https://tauri.app/concept/size/#cargo-configuration
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+panic = "abort"
+strip = true

@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+coverage/
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local env files
+.env
+.env.*
+*.local
+
+# Editors and OS files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.sw?
+Thumbs.db
+.DS_Store

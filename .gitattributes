@@ -1,0 +1,14 @@
+# LF everywhere, so Prettier and rustfmt checks match on Windows CI runners
+# (they check out with core.autocrlf=true by default).
+* text=auto eol=lf
+
+*.png binary
+*.ico binary
+*.icns binary
+*.mp3 binary
+*.wav binary
+*.ogg binary
+*.flac binary
+*.m4a binary
+*.zip binary
+*.sbpack binary
